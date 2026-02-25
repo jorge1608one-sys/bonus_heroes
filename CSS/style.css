@@ -1,0 +1,59 @@
+body {
+  background-image: url('../images/superheroes.jpg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+  position: relative;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6); 
+  z-index: -1;
+}
+
+
+h2 {
+  color: white;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.card {
+  background-color: white;
+  border-radius: 15px;
+  border: none;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+  padding: 20px;
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.display-4 {
+  font-size: 55px;
+}
+
+.btn {
+  background-color: #4e4376;
+  border: none;
+  border-radius: 8px;
+  font-weight: 500;
+  padding: 8px 15px;
+}
+
+.btn:hover {
+  background-color: #372f57;
+}
+
+section {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 30px;
+  border-radius: 15px;
+}
